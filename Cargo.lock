@@ -18,6 +18,24 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
+name = "bezotcorp-common"
+version = "0.1.0"
+dependencies = [
+ "bezotcorp-time",
+ "chrono",
+ "rand",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "bezotcorp-time"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+]
+
+[[package]]
 name = "bumpalo"
 version = "3.20.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -61,24 +79,6 @@ dependencies = [
  "num-traits",
  "wasm-bindgen",
  "windows-link",
-]
-
-[[package]]
-name = "common"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "common_time",
- "rand",
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "common_time"
-version = "0.1.0"
-dependencies = [
- "chrono",
 ]
 
 [[package]]

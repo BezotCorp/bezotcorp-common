@@ -62,7 +62,7 @@ An `Id128` consists of the following components:
 ## Example
 
 ```rust
-use common::custom_uuid::Id128;
+use bezotcorp_common::custom_uuid::Id128;
 
 fn main() {
     let id = Id128::new(42, None, None);
@@ -81,4 +81,4 @@ fn main() {
 
 ## License
 
-This module is licensed under the MIT License.
+This module is distributed under the Apache-2.0 license.

@@ -1,4 +1,3 @@
-// projects/libraries/common/src/name.rs
 // Define a common name type
 pub type Name = String;
 

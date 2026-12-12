@@ -1,13 +1,17 @@
 [package]
-name = "common"
+name = "bezotcorp-common"
 version = "0.1.0"
 edition = "2024"
-description = "A library for common utilities."
+description = "128-bit identifiers, name validation, and UTF-8 string manipulation utilities."
 license = "Apache-2.0"
+repository = "https://github.com/BezotCorp/bezotcorp-common"
+readme = "README.md"
+keywords = ["identifiers", "utf8", "utilities"]
+categories = ["data-structures"]
 
 [dependencies]
 thiserror = "2"
 chrono = "0.4"
-common_time = { path = "../common_time" }
+bezotcorp-time = { version = "0.1.0", path = "../bezotcorp-time" }
 serde = { version = "1", features = ["derive"] }
 rand = { version = "0.10", features = ["thread_rng"] }
