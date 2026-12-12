@@ -1,4 +1,3 @@
-// projects/libraries/common/src/common_id.rs
 //control file no use it for ID128
 use crate::custom_uuid::Id128;
 

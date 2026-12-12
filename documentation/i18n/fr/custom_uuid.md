@@ -1,6 +1,6 @@
 # custom_uuid (FR)
 
-Langue : [English](../../custom_uuid.md) | **Francais**
+Langue : [English](../../custom_uuid.md) | **Français**
 
 ## Statut
 

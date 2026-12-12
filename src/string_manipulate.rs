@@ -1,7 +1,5 @@
-// projects/libraries/common/src/string_manipulate.rs
 use std::path::{Path, PathBuf};
 
-/// projects/libraries/common/src/string_utils.rs
 /// Converts a byte slice to a trimmed UTF-8 string.
 pub fn trim_lossy(bytes: &[u8]) -> String {
     String::from_utf8_lossy(bytes).trim().to_string()

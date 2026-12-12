@@ -1,4 +1,3 @@
-// projects/libraries/common/src/custom_uuid.rs
 use rand::Rng;
 use serde::{Deserialize, Serialize};
 use std::fmt;

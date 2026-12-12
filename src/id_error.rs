@@ -1,4 +1,3 @@
-// projects/libraries/common/src/id_error.rs
 use std::fmt;
 
 #[derive(Debug)]
