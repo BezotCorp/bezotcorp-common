@@ -1,0 +1,13 @@
+[package]
+name = "common"
+version = "0.1.0"
+edition = "2024"
+description = "A library for common utilities."
+license = "Apache-2.0"
+
+[dependencies]
+thiserror = "2"
+chrono = "0.4"
+common_time = { path = "../common_time" }
+serde = { version = "1", features = ["derive"] }
+rand = { version = "0.10", features = ["thread_rng"] }
